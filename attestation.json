@@ -1,9 +1,9 @@
 {
   "pluginId": "neodex.decorbambou",
   "repo": "NDesumeur/neodex-plugin-decor-bambou",
-  "version": "1.0.0",
-  "sha256": "5de86e65eba1ad3f9baa0d5249523af43df4ab65b5c47c372a58d9202de6e199",
-  "approvedAt": "2026-11-22T19:05:25.792Z",
+  "version": "1.1.0",
+  "sha256": "774607b650e01da704d1c46000499affc16a3803a5e0899f4909b58f804fd25d",
+  "approvedAt": "2026-12-25T02:28:41.930Z",
   "neobase": ">=4.1.0",
-  "signature": "yceUGNJuhO7kUR9je0vtXLgOmSdnk96e7jwLJk3I8pWzG91vgf/JXANfkBxZo4kwKzhEtQ2ENcQs6HwBxRTbDw=="
+  "signature": "SdFphFDo8mVR+mos3YgZ2YXazj4M++A3y2delTnsbKx3t/5P9V06ln62qE/3A4ALbB4lF1Y/WPRjlFN7PBdPAw=="
 }
